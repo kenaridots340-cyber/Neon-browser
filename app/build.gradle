@@ -6,7 +6,7 @@ android {
   applicationId 'com.neonbrowser.tv'
   minSdk 17
   targetSdk 28
-  versionCode 123
-  versionName '1.2.3'
+  versionCode 124
+  versionName '1.2.4'
  }
 }
