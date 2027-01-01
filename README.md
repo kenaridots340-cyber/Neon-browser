@@ -1,19 +1,20 @@
 # Neon Browser 1.2.3
 
-TV-focused Android browser shell with neon globe/cursor branding and a neon-city home screen.
+TV-oriented Android browser shell with a neon home screen and four additional visual assets.
 
-## Included assets
-- `app/src/main/assets/neon-browser-home.webp` — home-screen city background.
-- `app/src/main/assets/neon-browser-logo.svg` — dedicated browser identity artwork.
-- `app/src/main/assets/neon-browser-icon.svg` — standalone in-app icon artwork.
-- `app/src/main/res/drawable/neon_browser_icon.xml` — Android launcher icon.
+## Assets
+- `neon-browser-logo.svg` — browser identity.
+- `neon-browser-icon.svg` — in-app icon artwork.
+- `neon-browser-search.svg` — search-bar artwork.
+- `neon-browser-badge.svg` — TV-ready badge.
+- `neon-browser-home.webp` — neon city background.
 
-## Features
-- Search/address bar routes non-URL queries to Google Search.
-- Android System WebView is the rendering engine. It is Chromium-based on devices whose installed WebView provider is Chromium; this app does not bundle Chrome.
-- Large D-pad-friendly shortcuts for Google, YouTube, Kia, Samsung, T-Mobile and onn.
-- Android TV / Fire OS compatible launcher metadata.
-- Bookmarks, history view, multi-tab management and download manager controls are visible placeholders and are not implemented in this version.
+## Features and limits
+- Google Search address bar and shortcut tiles.
+- Android System WebView rendering; Chromium-based when the installed provider is Chromium. Chrome is not bundled.
+- Android DownloadManager integration for file downloads.
+- Local browser history display; bookmark list is currently read-only and no in-app save-bookmark action is provided.
+- Single-tab operation; multi-tab UI is not implemented.
+- Android TV / Fire OS launcher metadata.
 
-## Build
-GitHub Actions runs `gradle assembleDebug` and uploads a debug APK artifact named `Neon-Browser-1.2.3-debug-APK`. The APK is not a signed production release.
+Build: GitHub Actions produces a debug APK artifact named `Neon-Browser-1.2.3-debug-APK`. This is not a signed production release.
