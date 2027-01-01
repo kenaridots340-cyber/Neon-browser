@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<title>Neon Browser 1.2.3</title>
+<title>Neon Browser 1.2.4</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,sans-serif;color:#fff;background:#050a20}
 body{min-height:100vh;background:linear-gradient(180deg,rgba(4,8,30,.12),rgba(4,8,30,.92)),url('neon-browser-home.webp') center top/cover fixed no-repeat}
@@ -22,7 +22,7 @@ button:focus,a:focus,input:focus{outline:4px solid #fff;outline-offset:3px;box-s
 .asset-chip img{width:32px;height:32px;object-fit:contain}
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.actions{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{min-height:100px}}
 </style></head><body>
-<header><img class="logo" src="neon-browser-logo.svg" alt="Neon Browser globe and cursor logo"><div><h1>Neon Browser</h1><div class="sub">Version 1.2.3 · Chromium-based WebView</div></div><div class="status">● Online-ready</div></header>
+<header><img class="logo" src="neon-browser-logo.svg" alt="Neon Browser globe and cursor logo"><div><h1>Neon Browser</h1><div class="sub">Version 1.2.4 · Chromium-based WebView</div></div><div class="status">● Online-ready</div></header>
 <main><form class="search" id="search"><span aria-hidden="true">⌕</span><input id="address" type="text" placeholder="Search or enter a web address" autocomplete="url" spellcheck="false"><button id="voice" type="button" aria-label="Voice search">🎙</button></form>
 <section class="grid" aria-label="Quick links">
 <a class="tile" href="https://www.google.com/"><span class="sym">G</span>Google</a><a class="tile" href="https://www.youtube.com/"><span class="sym">▶</span>YouTube</a><a class="tile" href="https://www.kia.com/"><span class="sym">KIA</span>Kia</a><a class="tile" href="https://www.samsung.com/"><span class="sym">S</span>Samsung</a><a class="tile" href="https://www.t-mobile.com/"><span class="sym">T</span>T-Mobile</a><a class="tile" href="https://www.walmart.com/"><span class="sym">onn.</span>onn.</a></section>
@@ -38,5 +38,5 @@ document.getElementById('voice').addEventListener('click',()=>{const SR=window.S
 document.getElementById('bookmarks').addEventListener('click',()=>{let b=JSON.parse(localStorage.getItem('neonBookmarks')||'[]');if(!b.length){notice.textContent='No bookmarks saved. Open a website, then use the browser menu to save it.';}else{notice.textContent='Saved bookmarks: '+b.map(x=>x.title||x.url).join(' · ');}});
 document.getElementById('history').addEventListener('click',()=>{let h=JSON.parse(localStorage.getItem('neonHistory')||'[]');notice.textContent=h.length?'Recent history: '+h.slice(0,5).map(x=>x.url).join(' · '):'No browsing history yet.';});
 document.getElementById('tabs').addEventListener('click',()=>notice.textContent='This version uses one browser tab. Multi-tab support is planned.');
-document.getElementById('downloads').addEventListener('click',()=>notice.textContent='Downloads are handled by Android Download Manager when a website starts a file download.');
+document.getElementById('downloads').addEventListener('click',()=>notice.textContent='Downloads use Android Download Manager. APK downloads open Android's installer after download; Android approval is required.');
 </script></body></html>
