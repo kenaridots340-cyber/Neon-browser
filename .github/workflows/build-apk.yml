@@ -26,10 +26,10 @@ jobs:
       - name: Verify APK
         run: test -s app/build/outputs/apk/debug/app-debug.apk
       - name: Package debug APK ZIP
-        run: zip -j Neon-Browser-1.2.3-debug-APK.zip app/build/outputs/apk/debug/app-debug.apk
+        run: zip -j Neon-Browser-1.2.4-debug-APK.zip app/build/outputs/apk/debug/app-debug.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: Neon-Browser-1.2.3-debug-APK-ZIP
-          path: Neon-Browser-1.2.3-debug-APK.zip
+          name: Neon-Browser-1.2.4-debug-APK-ZIP
+          path: Neon-Browser-1.2.4-debug-APK.zip
           if-no-files-found: error
           retention-days: 90
