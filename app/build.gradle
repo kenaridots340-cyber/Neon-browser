@@ -1,13 +1,13 @@
 plugins { id 'com.android.application' }
 
 android {
- namespace 'com.neonbrowser.tv'
- compileSdk 35
- defaultConfig {
-  applicationId 'com.neonbrowser.tv'
-  minSdk 17
-  targetSdk 28
-  versionCode 121
-  versionName '1.2.1'
- }
+    namespace 'com.neonbrowser.tv'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.neonbrowser.tv'
+        minSdk 17
+        targetSdk 28
+        versionCode 122
+        versionName '1.2.2'
+    }
 }
