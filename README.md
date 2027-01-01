@@ -4,8 +4,8 @@ TV-focused Android browser shell with neon globe/cursor branding and a neon-city
 
 ## Included assets
 - `app/src/main/assets/neon-browser-home.webp` — home-screen city background.
-- `app/src/main/assets/neon-browser-logo.webp` — dedicated browser identity artwork.
-- `app/src/main/assets/neon-browser-icon.webp` — standalone in-app icon artwork.
+- `app/src/main/assets/neon-browser-logo.svg` — dedicated browser identity artwork.
+- `app/src/main/assets/neon-browser-icon.svg` — standalone in-app icon artwork.
 - `app/src/main/res/drawable/neon_browser_icon.xml` — Android launcher icon.
 
 ## Features
